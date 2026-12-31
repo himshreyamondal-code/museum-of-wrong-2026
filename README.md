@@ -40,7 +40,7 @@ What you hang on the exhibit wall stays in your own browser. It is not sent anyw
 
 ## 🤖 AI help
 
-Built with help from Claude, which also drafted the stories.
+Built with help from Claude, which also drafted the stories. Gemini, in Google AI Studio, wrote the guide's questions.
 
 ## 👩‍💻 Made by
 
